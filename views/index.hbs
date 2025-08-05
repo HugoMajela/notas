@@ -1,0 +1,43 @@
+
+{{#if notas.length}}
+
+<div class="container">
+
+    
+</div>
+
+   <table class="table text-center table-hover">
+    <thead>
+        <tr class="table-primary text-center">
+            <th style="width: 100px;">Chave</th>
+            <th>Título</th>
+            <th style="width: 100px;">Prioridade</th>
+            <th style="width: 100px;">Alterar Status</th>
+        </tr>
+    </thead>
+    <tbody> 
+        {{#each notas}}
+        <tr>
+            {{#if this.lida}}
+            <td style="text-align: center;">{{this.chave}}</td>
+            <td><a href="/nota/consulta/{{this.chave}}">{{this.titulo}}</a></td>
+            <td>{{this.importancia}}</td>
+            <td style="text-align: center;"><a href="/nota/naolida/{{this.chave}}"><i class="bi bi-envelope-fill"></i></a></td>
+            {{else}}
+            <td style="text-align: center;"><b>{{this.chave}}</b></td>
+            <td><a href="/nota/consulta/{{this.chave}}"><b>{{this.titulo}}</b></a></td>
+            <td>{{this.importancia}}</td>
+            <td style="text-align: center;"><b><a href="/nota/lida/{{this.chave}}"><i class="bi bi-envelope-open "></i></a></b></td>
+            {{/if}}
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+
+{{else}}
+
+ <h1>Ainda não há nenhuma nota cadastrada!</h1>
+ <p><a href="/nota/cria">Cadastre uma nova nota</a></p>
+ 
+
+{{/if}}

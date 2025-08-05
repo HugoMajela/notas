@@ -1,0 +1,43 @@
+<h2>Criação de uma nova nota de texto</h2>
+
+<form method='POST' action='/nota/cria'>
+    <div class="container">
+
+        <!-- Linha com chave, importancia e título -->
+        <div class="row mb-3">
+            <div class="col-md-3">
+                <label for="chave" class="form-label">Chave</label>
+                <input type="text" class="form-control" name="chave" id="chave" placeholder="nota_1">
+            </div>
+
+            <div class="col-md-2">
+                <label for="importancia" class="form-label">Importância</label>
+                <input type="number" class="form-control" name="importancia" id="importancia" placeholder="1 a 5">
+            </div>
+
+            <div class="col-md-7">
+                <label for="titulo" class="form-label">Título</label>
+                <input type="text" class="form-control" name="titulo" id="titulo" placeholder="Nota teste">
+            </div>
+        </div>
+
+        <!-- Texto da Nota -->
+        <div class="mb-3">
+            <label for="texto" class="form-label">Texto da Nota</label>
+            <textarea class="form-control" name="texto" id="texto" rows="3"></textarea>
+        </div>
+
+        <!-- Checkbox -->
+        <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" name="lida" id="lida">
+            <label class="form-check-label" for="lida">
+                Nota Lida
+            </label>
+        </div>
+
+        <!-- Botões -->
+        <button type="submit" class="btn btn-success">Criar</button>
+        <a href="/" class="btn btn-secondary">Cancelar</a>
+
+    </div>
+</form>

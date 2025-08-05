@@ -1,0 +1,9 @@
+.custom-navbar {
+    background-color: #cfe2ff !important; /* Cor de fundo personalizada */
+}
+
+.tamanhoBarraPesquisa {
+  width: 400px;
+  margin-top: 18px;
+  margin-right: 80px;
+}
