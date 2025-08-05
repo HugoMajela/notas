@@ -6,6 +6,8 @@ var controllerIndex = require('../controller/controllerIndex.js');
 router.get('/', controllerIndex.tela_principal);
 router.post('/', controllerIndex.tela_principal);
 router.get('/sobre',controllerIndex.sobre);
+/* GET página de ajuda */
+router.get('/ajuda', controllerIndex.ajuda);
 
 
 
